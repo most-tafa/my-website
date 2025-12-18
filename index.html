@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Website</title>
+    <style>
+      /* ===== CSS ===== */
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+
+      body {
+        background-color: #f4f6f8;
+        color: #333;
+      }
+
+      header {
+        background-color: #1f2933;
+        color: #ffffff;
+        padding: 20px;
+      }
+
+      nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      nav ul {
+        list-style: none;
+        display: flex;
+        gap: 15px;
+      }
+
+      nav ul li a {
+        color: #ffffff;
+        text-decoration: none;
+        font-weight: bold;
+      }
+
+      nav ul li a:hover {
+        text-decoration: underline;
+      }
+
+      .container {
+        max-width: 1100px;
+        margin: 30px auto;
+        padding: 0 20px;
+      }
+
+      .hero {
+        background-color: #ffffff;
+        padding: 40px;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        margin-bottom: 30px;
+        text-align: center;
+      }
+
+      .hero h1 {
+        margin-bottom: 15px;
+      }
+
+      .hero p {
+        margin-bottom: 20px;
+        line-height: 1.6;
+      }
+
+      button {
+        background-color: #2563eb;
+        color: #ffffff;
+        border: none;
+        padding: 12px 20px;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 16px;
+      }
+
+      button:hover {
+        background-color: #1e40af;
+      }
+
+      .cards {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+      }
+
+      .card {
+        background-color: #ffffff;
+        padding: 20px;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      }
+
+      footer {
+        background-color: #1f2933;
+        color: #ffffff;
+        text-align: center;
+        padding: 15px;
+        margin-top: 40px;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- ===== HEADER ===== -->
+    <header>
+      <nav>
+        <h2>MyWebsite</h2>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Services</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <main class="container">
+      <section class="hero">
+        <h1>Welcome to My Website</h1>
+        <p>
+          This is a simple website built using HTML, CSS, and JavaScript. You
+          can customize it as you like.
+        </p>
+        <button onclick="showMessage()">Click Me</button>
+      </section>
+
+      <section class="cards">
+        <div class="card">
+          <h3>HTML</h3>
+          <p>HTML is used to structure the content of the website.</p>
+        </div>
+        <div class="card">
+          <h3>CSS</h3>
+          <p>CSS is used to style and design the website layout.</p>
+        </div>
+        <div class="card">
+          <h3>JavaScript</h3>
+          <p>JavaScript is used to add interactivity to the website.</p>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+      <p>&copy; 2025 MyWebsite. All rights reserved.</p>
+    </footer>
+
+    <!-- ===== JAVASCRIPT ===== -->
+    <script>
+      function showMessage() {
+        alert("Hello! This message is from JavaScript.");
+      }
+    </script>
+  </body>
+</html>
